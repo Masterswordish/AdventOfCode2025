@@ -18,20 +18,7 @@ public class Solution20250301
 
     private int CalculateJoltage(string line)
     {
-        var intList = new List<ArrayCoordinate>();
-        var index = 0;
-        
-        foreach (var character in line)
-        {
-            intList.Add(new ()
-            {
-                Value = character - '0',
-                Index = index
-            });
-            
-            index++;
-        }
-        
+        var intList = Helpers.CreateListCoordinates(line);
         var lengthList = intList.Count;
         
         //Ignore last digit since that won't be the highest joltage ever
@@ -47,10 +34,4 @@ public class Solution20250301
         return firstCoordinate.Value * 10 +
                intList[(firstCoordinate.Index + 1)..].MaxBy(coordinate => coordinate.Value).Value;
     }
-}
-
-public record ArrayCoordinate
-{
-    public int Value { get; set; }
-    public int Index { get; set; }
 }
