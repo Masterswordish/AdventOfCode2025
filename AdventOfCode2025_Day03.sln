@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventOfCode2025_Day03", "AdventOfCode2025_Day03\AdventOfCode2025_Day03.csproj", "{9F87E2BC-533D-40B9-8388-C416608A903E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdventOfCode2025", "AdventOfCode2025\AdventOfCode2025.csproj", "{C3B8F625-E368-42C5-9610-6E5CB09329FA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9F87E2BC-533D-40B9-8388-C416608A903E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F87E2BC-533D-40B9-8388-C416608A903E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F87E2BC-533D-40B9-8388-C416608A903E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F87E2BC-533D-40B9-8388-C416608A903E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3B8F625-E368-42C5-9610-6E5CB09329FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3B8F625-E368-42C5-9610-6E5CB09329FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3B8F625-E368-42C5-9610-6E5CB09329FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3B8F625-E368-42C5-9610-6E5CB09329FA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
