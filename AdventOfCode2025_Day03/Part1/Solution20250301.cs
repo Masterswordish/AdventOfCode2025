@@ -32,6 +32,8 @@ public class Solution20250301
 
         //Get maximum second digit and return the sum
         return firstCoordinate.Value * 10 +
-               intList[(firstCoordinate.Index + 1)..].MaxBy(coordinate => coordinate.Value).Value;
+               intList[(firstCoordinate.Index + 1)..]
+                   .MaxBy(coordinate => coordinate.Value)
+                   .Value;
     }
 }

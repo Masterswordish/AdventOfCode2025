@@ -7,4 +7,4 @@ var input = File.ReadAllLines($"Inputs/day{day:D2}.txt");
 var solution = new Solution20250302();
 var answer = solution.Solve(input);
 
-Console.WriteLine($"The answer to day {day} part 1 is: {answer}");
+Console.WriteLine($"The answer to day {day} part 2 is: {answer}");
