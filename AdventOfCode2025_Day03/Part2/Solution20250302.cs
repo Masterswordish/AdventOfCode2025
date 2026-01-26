@@ -1,4 +1,5 @@
-﻿using System.Text;
+﻿using System.Net;
+using System.Text;
 
 namespace AdventOfCode2025_Day03.Part2;
 
@@ -14,7 +15,6 @@ public class Solution20250302
         {
             var joltage = CalculateJoltage(line);
             result += joltage;
-            Console.WriteLine($"{line} provides {joltage} Joltage.");
         }
 
         return result;
@@ -26,13 +26,25 @@ public class Solution20250302
         var listCoordinates = Helpers.CreateListCoordinates(line);
         var lengthList = listCoordinates.Count;
         var digitsLeft = LoopDigits - 1;
-        var startIndex = 0;
+        var start = 0;
 
-        for (int i = 0; i < LoopDigits; i++)
+        for (var i = 0; i < LoopDigits; i++)
         {
-            var highestValidDigit = listCoordinates[startIndex..(lengthList - digitsLeft)].MaxBy(record => record.Value);
+            var highestValidDigit = new ListCoordinate();
+            // for loop over 1st -> final goalpost
+            for (var currentIndex = start; currentIndex < lengthList - digitsLeft; currentIndex++)
+            {
+                var coordinateToCheck = listCoordinates[currentIndex];
+                
+                if (coordinateToCheck.Value > highestValidDigit.Value)
+                {
+                    highestValidDigit = coordinateToCheck;
+                    if (highestValidDigit.Value == 9) break;
+                }
+            }
+            
             resultStringBuilder.Append(highestValidDigit.Value);
-            startIndex = highestValidDigit.Index + 1;
+            start = highestValidDigit.Index + 1;
             digitsLeft--;
         }
 
